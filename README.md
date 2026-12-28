@@ -1,4 +1,4 @@
-# 🤖 Mini AI SDLC Agent
+# Mini AI SDLC Agent
 
 A lightweight, functional **AI-powered Software Development Assistant** built from scratch in Python and Streamlit as part of the assignment **"Task 1: Create Agentic Workflows from Scratch."**
 
@@ -8,7 +8,7 @@ Architectural references:
 
 ---
 
-## 🎯 Project Overview & Objectives
+## Project Overview & Objectives
 
 Instead of relying on heavy multi-agent frameworks (such as LangChain, CrewAI, or AutoGen), this project uses clean, composable Python functions to combine **three core agentic workflow patterns** into one working application:
 
@@ -18,7 +18,7 @@ Instead of relying on heavy multi-agent frameworks (such as LangChain, CrewAI, o
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python 3.10+**
 - **Streamlit** (interactive web dashboard)
@@ -31,7 +31,7 @@ Instead of relying on heavy multi-agent frameworks (such as LangChain, CrewAI, o
 
 ---
 
-## 🧠 Agentic Workflow Patterns
+## Agentic Workflow Patterns
 
 ### 1. Prompt Chaining (`agents/prompt_chaining.py`)
 - **Stage 1 — Request Analysis:** Summarizes intent, target users, scope, and constraints.
@@ -51,7 +51,7 @@ Instead of relying on heavy multi-agent frameworks (such as LangChain, CrewAI, o
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -70,7 +70,7 @@ flowchart TD
 
 ---
 
-## 📁 Project Folder Structure
+## Project Folder Structure
 
 ```text
 mini_ai_sdlc_agent/
@@ -96,7 +96,7 @@ mini_ai_sdlc_agent/
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ```powershell
 # 1. Navigate to the project folder
@@ -112,7 +112,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 API Configuration
+## API Configuration
 
 1. Copy `.env.example` to `.env`:
    ```powershell
@@ -127,7 +127,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Execution Instructions
+## Execution Instructions
 
 ### Run the Streamlit Dashboard
 ```powershell
@@ -141,7 +141,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 💡 Sample Input & Output
+## Sample Input & Output
 
 **Sample Input:**
 > "Build a student management system that allows users to register, log in, add student details, update student information, and delete student records."
@@ -157,7 +157,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 Place your captured screenshots inside the `screenshots/` directory and update the links below:
 
@@ -167,10 +167,11 @@ Place your captured screenshots inside the `screenshots/` directory and update t
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Add **Parallelization** (e.g., generating security, database, and UI specs concurrently).
 - Add **Orchestrator-Workers** to break plans into ready-to-assign GitHub issues.
 - Persist execution history in SQLite for side-by-side comparison across runs.
 - Support exporting plans as PDF or Jira/Linear CSV tickets.
 - Add token usage and cost tracking per workflow stage.
+
